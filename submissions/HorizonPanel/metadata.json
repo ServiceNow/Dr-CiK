@@ -1,0 +1,9 @@
+{
+  "method": "HorizonPanel",
+  "organization": "Yihao WANG",
+  "type": "statistical",
+  "base_model": "Rolling-origin statistical ensemble",
+  "reproduction": "https://github.com/WangYihao-Nik/HorizonPanel/tree/536c6929e6c6fd5e8e6c96f67ae7dd5e6eadd3e1",
+  "contact": "https://github.com/WangYihao-Nik",
+  "notes": "Forecasting track, history only. Uses numeric observations, sampling interval and forecast length. Produces 100 sample paths for every hidden task. Development labels informed calibration."
+}
